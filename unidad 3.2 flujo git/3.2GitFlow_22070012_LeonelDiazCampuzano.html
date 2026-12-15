@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Práctica 3.2 GitFlow - Leonel Diaz Campuzano</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 15mm 18mm 15mm 18mm;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    line-height: 1.4;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .header-block {
+    text-align: center;
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #000000;
+    line-height: 1.3;
+  }
+
+  .meta-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 10pt;
+  }
+  .meta-info td {
+    padding: 2px 0;
+    vertical-align: top;
+  }
+
+  .section-heading {
+    font-size: 11pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    color: #000000;
+  }
+
+  .subtitle {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .intro-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 12px;
+  }
+
+  .step-box {
+    margin-bottom: 18px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .step-title {
+    font-weight: bold;
+    font-size: 10pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .step-desc {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+    color: #000000;
+  }
+
+  .img-container {
+    text-align: center;
+    margin: 6px 0 10px 0;
+  }
+
+  .img-container img {
+    max-width: 92%;
+    height: auto;
+    border: 1px solid #222222;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+    display: inline-block;
+  }
+
+  .rp-section {
+    margin-top: 16px;
+    margin-bottom: 12px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .rp-title {
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .rp-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+  }
+
+  @media print {
+    body { background: #ffffff; }
+    .step-box { page-break-inside: avoid; break-inside: avoid; }
+    .rp-section { page-break-inside: avoid; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header-block">
+    REPORTE DE PRÁCTICA<br>
+    INSTITUTO TECNOLÓGICO SUPERIOR DE HUETAMO<br>
+    INGENIERÍA EN SISTEMAS COMPUTACIONALES
+  </div>
+
+  <table class="meta-info">
+    <tr>
+      <td style="width: 60%;"><strong>Nombre del alumno:</strong> Leonel Diaz Campuzano</td>
+      <td style="width: 40%;"><strong>No. de control:</strong> 22070012</td>
+    </tr>
+    <tr>
+      <td><strong>Práctica No.:</strong>  3.2</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Asignatura:</strong> Desarrollo de aplicaciones móviles</td>
+      <td><strong>Fecha de realización:</strong> 25-10-2026</td>
+    </tr>
+  </table>
+
+  <div class="section-heading">Resultados</div>
+  <div class="subtitle">Práctica de Flujo de Trabajo Git: Procedimientos de Pull, Realizar Cambios, Push y Merge por el PM</div>
+  <div class="intro-text">
+    En esta práctica se realizó el procedimiento completo del flujo de trabajo colaborativo en Git (GitFlow) para el proyecto SCADA Master 4.0. Se ejecutó la descarga de actualizaciones remotas mediante Pull, la implementación y adición de cambios en el proyecto local, el envío de actualizaciones mediante Push, y el procedimiento del Project Manager (PM) para revisar, comunicar y autorizar el Merge de los cambios a la rama principal. A continuación, se mostrará con capturas y escrito cada paso con la captura correspondiente.
+  </div>
+
+  <!-- PASO 1 -->
+  <div class="step-box">
+    <div class="step-title">Paso 1. Describe el procedimiento para hacer Pull</div>
+    <div class="step-desc">
+      Como primer paso, lo que se hizo fue abrir la terminal de Git Bash UCRT64 en la rama local activa (prog1) y ejecutar el comando <code>git pull origin main</code>. Este procedimiento descarga e integra las últimas actualizaciones y commits que hayan sido publicados en la rama principal remota del servidor en GitHub, asegurando que el espacio de trabajo local esté 100% al día antes de comenzar a editar código.
+    </div>
+    <div class="img-container">
+      <img src="paso_01_procedimiento_pull.png" alt="Paso 1 Procedimiento Pull">
+    </div>
+  </div>
+
+  <!-- PASO 2 -->
+  <div class="step-box">
+    <div class="step-title">Paso 2. Describe el procedimiento de realizar cambios en el proyecto</div>
+    <div class="step-desc">
+      A continuación, se procedió a realizar las modificaciones necesarias en el código fuente del proyecto SCADA Master 4.0 (optimizaciones en el servicio de sockets TCP <code>mqtt_placas_service.dart</code> y el servidor MicroPython <code>servidor_app.py</code>). Una vez editados los archivos, se ejecutó <code>git status</code> para verificar los componentes modificados y se agregaron al área de preparación (staging area) mediante el comando <code>git add .</code>
+    </div>
+    <div class="img-container">
+      <img src="paso_02_realizar_cambios_proyecto.png" alt="Paso 2 Realizar Cambios">
+    </div>
+  </div>
+
+  <!-- PASO 3 -->
+  <div class="step-box">
+    <div class="step-title">Paso 3. Describe el procedimiento para hacer Push</div>
+    <div class="step-desc">
+      En este paso se procedió a registrar los cambios preparados en el historial del repositorio local corriendo el comando <code>git commit -m "Optimizacion de reconexion de sockets TCP e I2C en rama prog1"</code>. Seguidamente, se ejecutó el comando <code>git push origin prog1</code> desde la terminal UCRT64 para subir el commit e informar al repositorio remoto en GitHub sobre las actualizaciones de la rama.
+    </div>
+    <div class="img-container">
+      <img src="paso_03_procedimiento_push.png" alt="Paso 3 Procedimiento Push">
+    </div>
+  </div>
+
+  <!-- PASO 4 -->
+  <div class="step-box">
+    <div class="step-title">Paso 4. Describe el procedimiento del PM: Revisa cambios enviados por Prog1 o Prog2 y Comunica</div>
+    <div class="step-desc">
+      Para la etapa de integración, el Project Manager (PM / Administrador del Proyecto @LEONEL01295) ingresó a la plataforma web de GitHub para revisar los cambios enviados por el desarrollador (Prog1 o Prog2). El PM abrió la propuesta de cambios (Pull Request #4), inspeccionó las líneas insertadas en el módulo de red y se comunicó con los colaboradores a través de la caja de comentarios, validando que el código cumple con las pruebas de rendimiento.
+    </div>
+    <div class="img-container">
+      <img src="paso_04_revision_pm_comunicacion.png" alt="Paso 4 Revision PM Comunicacion">
+    </div>
+  </div>
+
+  <!-- PASO 5 -->
+  <div class="step-box">
+    <div class="step-title">Paso 5. Describe el procedimiento del PM: Autoriza cambios a Prog1 o Prog2 (Merge)</div>
+    <div class="step-desc">
+      Por último, habiendo revisado y aprobado el código enviado por Prog1/Prog2, el PM autorizó la integración mediante la opción Merge Pull Request en GitHub. Este procedimiento fusionó automáticamente las modificaciones de la rama prog1 dentro de la rama principal de producción (main), confirmando el cierre exitoso de la tarea con 0 conflictos de fusión.
+    </div>
+    <div class="img-container">
+      <img src="paso_05_autorizacion_merge_pull_request.png" alt="Paso 5 Autorizacion Merge">
+    </div>
+  </div>
+
+  <!-- CAMPOS OBLIGATORIOS RP -->
+  <div class="rp-section">
+    <div class="rp-title">Conclusiones</div>
+    <div class="rp-text">
+      Para terminar, en esta práctica me quedó claro que dominar el ciclo completo de Git (Pull, Cambios, Push y Merge) resulta indispensable para el trabajo en equipo en proyectos de software. Ejecutar un git pull antes de empezar a programar evita conflictos de versión, mientras que el rol de revisión y autorización del PM garantiza que sólo el código validado e integrado correctamente llegue a la rama principal de producción. Además, comprobar en la plataforma web que el Merge se realizó sin errores fue la mejor forma de confirmar que todo el procedimiento se realizó de manera adecuada.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Observaciones</div>
+    <div class="rp-text">
+      Durante la práctica se observó que mantener la comunicación fluida entre el PM y los desarrolladores (Prog1 y Prog2) facilita la resolución rápida de comentarios durante la revisión de Pull Requests. Asimismo, se comprobó que realizar commits frecuentes y pequeños hace que la operación de Merge sea limpia y automática.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Anexos</div>
+    <div class="rp-text">
+      • Repositorio Remoto GitHub: <code>https://github.com/LEONEL01295/scada-master</code><br>
+      • Pull Request Integrada en GitHub: <code>https://github.com/LEONEL01295/scada-master/pull/4</code><br>
+      • Documentación Oficial de Git Pull & Merge: <code>https://git-scm.com/docs/git-merge</code>
+    </div>
+  </div>
+
+</body>
+</html>
