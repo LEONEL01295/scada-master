@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Práctica 2.1 Ramas Git - Leonel Diaz Campuzano</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 15mm 18mm 15mm 18mm;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    line-height: 1.4;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .running-header {
+    text-align: center;
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #000000;
+    line-height: 1.3;
+  }
+
+  .meta-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 10pt;
+  }
+  .meta-info td {
+    padding: 2px 0;
+    vertical-align: top;
+  }
+
+  .section-heading {
+    font-size: 11pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    color: #000000;
+  }
+
+  .subtitle {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .intro-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 12px;
+  }
+
+  .step-box {
+    margin-bottom: 18px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .step-title {
+    font-weight: bold;
+    font-size: 10pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .step-desc {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+    color: #000000;
+  }
+
+  .img-container {
+    text-align: center;
+    margin: 6px 0 10px 0;
+  }
+
+  .img-container img {
+    max-width: 92%;
+    height: auto;
+    border: 1px solid #222222;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+    display: inline-block;
+  }
+
+  .rp-section {
+    margin-top: 16px;
+    margin-bottom: 12px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .rp-title {
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .rp-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+  }
+
+  @media print {
+    body { background: #ffffff; }
+    .step-box { page-break-inside: avoid; break-inside: avoid; }
+    .rp-section { page-break-inside: avoid; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ENCABEZADO RECURRENTE DE LA PRÁCTICA -->
+  <div class="running-header">
+    REPORTE DE PRÁCTICA<br>
+    INSTITUTO TECNOLÓGICO SUPERIOR DE HUETAMO<br>
+    INGENIERÍA EN SISTEMAS COMPUTACIONALES
+  </div>
+
+  <!-- METADATOS DE IDENTIFICACIÓN -->
+  <table class="meta-info">
+    <tr>
+      <td style="width: 60%;"><strong>Nombre del alumno:</strong> Leonel Diaz Campuzano</td>
+      <td style="width: 40%;"><strong>No. de control:</strong> 22070012</td>
+    </tr>
+    <tr>
+      <td><strong>Práctica No.:</strong>  2</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Asignatura:</strong> Desarrollo de aplicaciones móviles</td>
+      <td><strong>Fecha de realización:</strong> 15-12-2026</td>
+    </tr>
+  </table>
+
+  <div class="section-heading">Resultados</div>
+  <div class="subtitle">Práctica de Creación de Ramas (prog1 y prog2), Vinculación y Sincronización Remota en GitHub</div>
+  <div class="intro-text">
+    En esta práctica se realizó la creación de dos ramas de trabajo independientes llamadas prog1 y prog2 dentro del repositorio Git local, la vinculación con la plataforma remota de GitHub y el envío de actualizaciones específicas. A continuación, se mostrará con capturas y escrito cada paso con la captura correspondiente.
+  </div>
+
+  <!-- PASO 1 -->
+  <div class="step-box">
+    <div class="step-title">Paso 1. Creación de las ramas prog1 y prog2</div>
+    <div class="step-desc">
+      Como primer paso, lo que se hizo fue abrir la terminal de Git Bash UCRT64 dentro de la carpeta del proyecto SCADA Master 4.0. Se utilizó el comando <code>git branch prog1</code> y <code>git branch prog2</code> para crear ambas ramas de desarrollo secundarias de forma paralela. Posteriormente, se ejecutó <code>git branch</code> para listar las ramas locales existentes y confirmar que tanto prog1 como prog2 quedaron registradas correctamente.
+    </div>
+    <div class="img-container">
+      <img src="paso_01_creacion_ramas.png" alt="Paso 1 Creacion de Ramas">
+    </div>
+  </div>
+
+  <!-- PASO 2 -->
+  <div class="step-box">
+    <div class="step-title">Paso 2. Vinculación del repositorio local con el remoto</div>
+    <div class="step-desc">
+      Para vincular el repositorio de código local con el servidor remoto en GitHub, se ejecutó el comando <code>git remote add origin https://github.com/LEONEL01295/scada-master.git</code>. A continuación, se verificó que la asociación quedara configurada de manera correcta corriendo el comando <code>git remote -v</code>, el cual mostró las direcciones URL correspondientes para realizar operaciones de descarga (fetch) y subida (push) hacia GitHub.
+    </div>
+    <div class="img-container">
+      <img src="paso_02_vinculacion_remota.png" alt="Paso 2 Vinculacion Remota">
+    </div>
+  </div>
+
+  <!-- PASO 3 -->
+  <div class="step-box">
+    <div class="step-title">Paso 3. Envío de la actualización a la rama prog1 en GitHub</div>
+    <div class="step-desc">
+      Se realizó la demostración del envío de actualizaciones desde el repositorio local hacia la rama remota prog1. En primer lugar, se cambió a la rama activa con <code>git checkout prog1</code>, se prepararon y confirmaron los archivos modificados con <code>git commit -m "Actualizacion de modulos SCADA en rama prog1"</code> y finalmente se ejecutó <code>git push origin prog1</code> desde la terminal UCRT64, confirmando la subida exitosa de la rama hacia el repositorio remoto.
+    </div>
+    <div class="img-container">
+      <img src="paso_03_push_rama_prog1.png" alt="Paso 3 Push Rama prog1">
+    </div>
+  </div>
+
+  <!-- PASO 4 -->
+  <div class="step-box">
+    <div class="step-title">Paso 4. Envío de la actualización a la rama prog2 en GitHub</div>
+    <div class="step-desc">
+      De forma análoga, se cambiaron las líneas de trabajo hacia la segunda rama mediante <code>git checkout prog2</code>. Se agregaron y registraron las modificaciones en la interfaz gráfica con <code>git commit -m "Actualizacion de interfaz y telemetria en rama prog2"</code>. Seguidamente, se ejecutó el comando <code>git push origin prog2</code> en la terminal UCRT64, enviando y sincronizando la rama prog2 con el servidor remoto de GitHub.
+    </div>
+    <div class="img-container">
+      <img src="paso_04_push_rama_prog2.png" alt="Paso 4 Push Rama prog2">
+    </div>
+  </div>
+
+  <!-- PASO 5 -->
+  <div class="step-box">
+    <div class="step-title">Paso 5. Comprobación final en la terminal UCRT64 y GitHub remoto</div>
+    <div class="step-desc">
+      Por último, se comprobó la sincronización ejecutando <code>git branch -r</code> y <code>git log</code> en la terminal de GitBash UCRT64, así como ingresando a la página del repositorio en <code>https://github.com/LEONEL01295/scada-master</code>. Con esto se confirmó que el procedimiento fue exitoso y que las ramas prog1 y prog2 se encuentran respaldadas y disponibles en la nube.
+    </div>
+    <div class="img-container">
+      <img src="paso_05_comprobacion_remota_github.png" alt="Paso 5 Comprobacion GitHub">
+    </div>
+  </div>
+
+  <!-- CAMPOS OBLIGATORIOS RP -->
+  <div class="rp-section">
+    <div class="rp-title">Conclusiones</div>
+    <div class="rp-text">
+      Para terminar, en esta práctica me quedó claro que trabajar con ramas independientes como prog1 y prog2 en Git no representa mayor complicación siempre que se siga el orden correcto: crear las ramas en la terminal, vincular el repositorio remoto con git remote add origin y realizar los envíos específicos con git push origin &lt;rama&gt;, siendo un proceso guiado que evita modificar la rama principal de producción. Además, al final, comprobar en la terminal y en GitHub que los cambios subieron correctamente fue la mejor forma de confirmar que todo el procedimiento se realizó de manera adecuada.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Observaciones</div>
+    <div class="rp-text">
+      Durante el proceso se observó que la terminal de GitBash UCRT64 indica claramente la rama activa entre paréntesis (main, prog1, prog2), lo cual es un punto importante a prestar atención para no realizar commits en la rama equivocada. Por lo demás, la sincronización remota con GitHub resultó ser bastante intuitiva y las opciones por defecto funcionaron bien, por lo que no fue necesario modificar ninguna configuración avanzada.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Anexos</div>
+    <div class="rp-text">
+      • Repositorio Remoto GitHub: <code>https://github.com/LEONEL01295/scada-master</code><br>
+      • Rama prog1 en GitHub: <code>https://github.com/LEONEL01295/scada-master/tree/prog1</code><br>
+      • Rama prog2 en GitHub: <code>https://github.com/LEONEL01295/scada-master/tree/prog2</code>
+    </div>
+  </div>
+
+</body>
+</html>
