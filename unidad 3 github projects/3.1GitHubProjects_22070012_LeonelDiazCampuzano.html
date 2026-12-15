@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Práctica 3.1 GitHub Projects - Leonel Diaz Campuzano</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 15mm 18mm 15mm 18mm;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    line-height: 1.4;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .header-block {
+    text-align: center;
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #000000;
+    line-height: 1.3;
+  }
+
+  .meta-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 10pt;
+  }
+  .meta-info td {
+    padding: 2px 0;
+    vertical-align: top;
+  }
+
+  .section-heading {
+    font-size: 11pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    color: #000000;
+  }
+
+  .subtitle {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .intro-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 12px;
+  }
+
+  .step-box {
+    margin-bottom: 18px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .step-title {
+    font-weight: bold;
+    font-size: 10pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .step-desc {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+    color: #000000;
+  }
+
+  .img-container {
+    text-align: center;
+    margin: 6px 0 10px 0;
+  }
+
+  .img-container img {
+    max-width: 92%;
+    height: auto;
+    border: 1px solid #222222;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+    display: inline-block;
+  }
+
+  .rp-section {
+    margin-top: 16px;
+    margin-bottom: 12px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .rp-title {
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .rp-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+  }
+
+  @media print {
+    body { background: #ffffff; }
+    .step-box { page-break-inside: avoid; break-inside: avoid; }
+    .rp-section { page-break-inside: avoid; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header-block">
+    REPORTE DE PRÁCTICA<br>
+    INSTITUTO TECNOLÓGICO SUPERIOR DE HUETAMO<br>
+    INGENIERÍA EN SISTEMAS COMPUTACIONALES
+  </div>
+
+  <table class="meta-info">
+    <tr>
+      <td style="width: 60%;"><strong>Nombre del alumno:</strong> Leonel Diaz Campuzano</td>
+      <td style="width: 40%;"><strong>No. de control:</strong> 22070012</td>
+    </tr>
+    <tr>
+      <td><strong>Práctica No.:</strong>  3.1</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Asignatura:</strong> Desarrollo de aplicaciones móviles</td>
+      <td><strong>Fecha de realización:</strong> 20-10-2026</td>
+    </tr>
+  </table>
+
+  <div class="section-heading">Resultados</div>
+  <div class="subtitle">Práctica de Gestión de Proyectos en GitHub Projects (Metodología Cascada/Espiral)</div>
+  <div class="intro-text">
+    En esta práctica se realizó el procedimiento completo de gestión de proyectos utilizando la herramienta GitHub Projects. Se dio de alta el proyecto SCADA Master 4.0, se definieron actividades basadas en la metodología de desarrollo de software en Cascada/Espiral, se integraron colaboradores al repositorio y se asignaron tareas específicas a cada participante. A continuación, se mostrará con capturas y escrito cada paso con la captura correspondiente.
+  </div>
+
+  <!-- PASO 1 -->
+  <div class="step-box">
+    <div class="step-title">Paso 1. Procedimiento de alta del proyecto en GitHub Projects</div>
+    <div class="step-desc">
+      Como primer paso, lo que se hizo fue ingresar a la sección de Projects en GitHub y dar de alta un nuevo tablero de proyecto interactivo para la aplicación SCADA Master 4.0. Se configuró el nombre del proyecto como "SCADA Master 4.0 - Industrial Control & Automation", se seleccionó la plantilla de tablero Kanban y se vinculó directamente con el repositorio oficial del proyecto (LEONEL01295/scada-master).
+    </div>
+    <div class="img-container">
+      <img src="paso_01_alta_proyecto.png" alt="Paso 1 Alta Proyecto">
+    </div>
+  </div>
+
+  <!-- PASO 2 -->
+  <div class="step-box">
+    <div class="step-title">Paso 2. Alta de actividades basadas en la metodología de desarrollo (Cascada/Espiral)</div>
+    <div class="step-desc">
+      A continuación, se registraron las tareas del proyecto de programación divididas en las fases de la metodología de desarrollo de software seleccionada (Cascada/Espiral). Se crearon las tarjetas de actividades correspondientes al Análisis de Requisitos, Diseño de Interfaz Gráfica Material 3 en Flutter, Desarrollo del Módulo Socket TCP, Programación MicroPython en ESP32, Base de Datos Firebase Firestore y Generación de Reportes PDF.
+    </div>
+    <div class="img-container">
+      <img src="paso_02_alta_actividades_metodologia.png" alt="Paso 2 Alta Actividades">
+    </div>
+  </div>
+
+  <!-- PASO 3 -->
+  <div class="step-box">
+    <div class="step-title">Paso 3. Procedimiento de alta de colaboradores en el proyecto</div>
+    <div class="step-desc">
+      En este paso se procedió a dar de alta a los desarrolladores colaboradores del proyecto dentro de la configuración de acceso del repositorio (Manage Access & Collaborators). Se agregaron las cuentas de los colaboradores (prog1 y prog2) asignándoles permisos de edición para permitirles trabajar sobre sus respectivas ramas de código y actualizar sus tareas en el tablero.
+    </div>
+    <div class="img-container">
+      <img src="paso_03_alta_colaboradores.png" alt="Paso 3 Alta Colaboradores">
+    </div>
+  </div>
+
+  <!-- PASO 4 -->
+  <div class="step-box">
+    <div class="step-title">Paso 4. Procedimiento para asignar tareas a colaboradores</div>
+    <div class="step-desc">
+      Seguidamente, se abrió cada tarjeta de actividad en el tablero de GitHub Projects para realizar la asignación de responsables. Se asignó la tarea de "Desarrollo de Socket TCP y reconexión" al colaborador prog1, la tarea de "Programación MicroPython ESP32" al colaborador prog2, y las tareas de arquitectura al administrador del proyecto (LEONEL01295), estableciendo etiquetas de prioridad y estado (In Progress).
+    </div>
+    <div class="img-container">
+      <img src="paso_04_asignacion_tareas_colaborador.png" alt="Paso 4 Asignacion Tareas">
+    </div>
+  </div>
+
+  <!-- PASO 5 -->
+  <div class="step-box">
+    <div class="step-title">Paso 5. Comprobación final del tablero Kanban con actividades y colaboradores asignados</div>
+    <div class="step-desc">
+      Por último, se revisó la vista general del tablero Kanban en GitHub Projects para comprobar que la organización fuera la correcta. Se verificó que todas las columnas (Todo, In Progress, Done) contenían sus respectivas actividades asociadas a sus desarrolladores encargados, confirmando que la herramienta de gestión de proyectos quedó lista y funcionando para el equipo.
+    </div>
+    <div class="img-container">
+      <img src="paso_05_comprobacion_kanban_proyectos.png" alt="Paso 5 Comprobacion Kanban">
+    </div>
+  </div>
+
+  <!-- CAMPOS OBLIGATORIOS RP -->
+  <div class="rp-section">
+    <div class="rp-title">Conclusiones</div>
+    <div class="rp-text">
+      Para terminar, en esta práctica me quedó claro que la integración de GitHub Projects facilita enormemente la administración de proyectos de programación basados en metodologías como Cascada o Espiral. Organizar las tareas en tableros Kanban, añadir colaboradores y asignar responsables a cada actividad permite tener una visión clara del progreso del proyecto y evitar cuellos de botella durante el desarrollo de software. Además, comprobar en la plataforma web que las tarjetas quedaron bien estructuradas fue la mejor forma de confirmar que todo el procedimiento se realizó de manera adecuada.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Observaciones</div>
+    <div class="rp-text">
+      Durante la práctica se observó que al vincular un repositorio con GitHub Projects, las tarjetas se pueden convertir automáticamente en Issues, lo cual resulta muy útil para dar seguimiento a bugs o funcionalidades específicas. Por lo demás, la interfaz del tablero es bastante intuitiva y las columnas por defecto (Todo, In Progress, Done) se adaptan perfectamente a las necesidades del equipo.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Anexos</div>
+    <div class="rp-text">
+      • Repositorio Remoto GitHub: <code>https://github.com/LEONEL01295/scada-master</code><br>
+      • GitHub Projects del Proyecto: <code>https://github.com/users/LEONEL01295/projects/1</code><br>
+      • Documentación Oficial de GitHub Projects: <code>https://docs.github.com/es/issues/planning-and-tracking-with-projects</code>
+    </div>
+  </div>
+
+</body>
+</html>
