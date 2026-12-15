@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Reporte de Práctica 4.2 Repo Remoto - Leonel Diaz Campuzano</title>
+<style>
+  @page {
+    size: letter portrait;
+    margin: 15mm 18mm 15mm 18mm;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+    line-height: 1.4;
+    font-size: 10pt;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .header-block {
+    text-align: center;
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1.5px solid #000000;
+    line-height: 1.3;
+  }
+
+  .meta-info {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 10pt;
+  }
+  .meta-info td {
+    padding: 2px 0;
+    vertical-align: top;
+  }
+
+  .section-heading {
+    font-size: 11pt;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    color: #000000;
+  }
+
+  .subtitle {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .intro-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 12px;
+  }
+
+  .step-box {
+    margin-bottom: 18px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .step-title {
+    font-weight: bold;
+    font-size: 10pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .step-desc {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+    color: #000000;
+  }
+
+  .img-container {
+    text-align: center;
+    margin: 6px 0 10px 0;
+  }
+
+  .img-container img {
+    max-width: 92%;
+    height: auto;
+    border: 1px solid #222222;
+    border-radius: 3px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.12);
+    display: inline-block;
+  }
+
+  .rp-section {
+    margin-top: 16px;
+    margin-bottom: 12px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .rp-title {
+    font-weight: bold;
+    font-size: 10.5pt;
+    margin-bottom: 3px;
+    color: #000000;
+  }
+
+  .rp-text {
+    text-align: justify;
+    font-size: 10pt;
+    margin-bottom: 8px;
+  }
+
+  @media print {
+    body { background: #ffffff; }
+    .step-box { page-break-inside: avoid; break-inside: avoid; }
+    .rp-section { page-break-inside: avoid; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header-block">
+    REPORTE DE PRÁCTICA<br>
+    INSTITUTO TECNOLÓGICO SUPERIOR DE HUETAMO<br>
+    INGENIERÍA EN SISTEMAS COMPUTACIONALES
+  </div>
+
+  <table class="meta-info">
+    <tr>
+      <td style="width: 60%;"><strong>Nombre del alumno:</strong> Leonel Diaz Campuzano</td>
+      <td style="width: 40%;"><strong>No. de control:</strong> 22070012</td>
+    </tr>
+    <tr>
+      <td><strong>Práctica No.:</strong>  4.2</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><strong>Asignatura:</strong> Desarrollo de aplicaciones móviles</td>
+      <td><strong>Fecha de realización:</strong> 30-11-2026</td>
+    </tr>
+  </table>
+
+  <div class="section-heading">Resultados</div>
+  <div class="subtitle">Práctica de Repositorio Remoto Propio en GitHub: Alta, Pull del PM, Registro de Cambios, Add, Commit y Push</div>
+  <div class="intro-text">
+    En esta práctica se realizó el procedimiento completo para configurar y sincronizar un repositorio remoto propio en GitHub para el proyecto SCADA Master 4.0. Se dio de alta el repositorio remoto en la cuenta personal del desarrollador, se ejecutó la actualización con Pull desde el repositorio del Project Manager (PM), se registraron y prepararon modificaciones locales en el código fuente, y se completó la secuencia de actualización mediante add, commit y push, comprobando el resultado final en la plataforma web de GitHub. A continuación, se mostrará con capturas y escrito cada paso con la captura correspondiente.
+  </div>
+
+  <!-- PASO 1 -->
+  <div class="step-box">
+    <div class="step-title">Paso 1. Alta: Dar de alta el repositorio remoto en cuenta propia</div>
+    <div class="step-desc">
+      Como primer paso, lo que se hizo fue dar de alta el repositorio remoto propio en la cuenta de GitHub (LEONEL01295/scada-master). En la terminal de Git Bash UCRT64 se ejecutó el comando <code>git remote add origin https://github.com/LEONEL01295/scada-master.git</code> para asociar la copia local con el servidor remoto. Con <code>git remote -v</code> se verificó que las direcciones de descarga (fetch) y envío (push) quedaron configuradas correctamente.
+    </div>
+    <div class="img-container">
+      <img src="paso_01_alta_repo_remoto_propio.png" alt="Paso 1 Alta Repo Remoto Propio">
+    </div>
+  </div>
+
+  <!-- PASO 2 -->
+  <div class="step-box">
+    <div class="step-title">Paso 2. Actualizar repo: Pull del repo remoto del PM</div>
+    <div class="step-desc">
+      A continuación, se ejecutó la actualización de la copia local descargando los últimos cambios publicados por el Project Manager (PM) mediante el comando <code>git pull origin main</code>. Este procedimiento integró la versión estable de la rama principal del PM en el espacio de trabajo local antes de comenzar a implementar nuevas modificaciones.
+    </div>
+    <div class="img-container">
+      <img src="paso_02_pull_repo_remoto_pm.png" alt="Paso 2 Pull Repo Remoto PM">
+    </div>
+  </div>
+
+  <!-- PASO 3 -->
+  <div class="step-box">
+    <div class="step-title">Paso 3. Registrar cambios: Realizar cambios en repo local</div>
+    <div class="step-desc">
+      En este paso se procedió a realizar las modificaciones necesarias en el código fuente del proyecto SCADA Master 4.0 (ajustes de telemetría y dependencias en <code>pubspec.yaml</code> y <code>mqtt_placas_service.dart</code>). Se corrió el comando <code>git status</code> en la terminal UCRT64 para listar los componentes modificados que requerían ser registrados.
+    </div>
+    <div class="img-container">
+      <img src="paso_03_realizar_cambios_repo_local.png" alt="Paso 3 Realizar Cambios Repo Local">
+    </div>
+  </div>
+
+  <!-- PASO 4 -->
+  <div class="step-box">
+    <div class="step-title">Paso 4. Actualización: Actualización del archivo * add * commit * push (repo remoto propio)</div>
+    <div class="step-desc">
+      Seguidamente, se completó la secuencia oficial de actualización en Git. Primero se agregaron los archivos al área de preparación con <code>git add .</code>, luego se confirmó el historial de cambios con <code>git commit -m "Actualizacion de modulos de control SCADA e I2C"</code>, y finalmente se enviaron las modificaciones al repositorio remoto propio ejecutando <code>git push origin main</code>.
+    </div>
+    <div class="img-container">
+      <img src="paso_04_actualizacion_add_commit_push.png" alt="Paso 4 Actualizacion Add Commit Push">
+    </div>
+  </div>
+
+  <!-- PASO 5 -->
+  <div class="step-box">
+    <div class="step-title">Paso 5. Actualiza repo remoto: Evidencia en resultado final en el repositorio final (GitHub)</div>
+    <div class="step-desc">
+      Por último, se comprobó el resultado final de la actualización ejecutando <code>git log -n 1 --stat</code> en la terminal UCRT64 e ingresando a la plataforma web de GitHub en <code>https://github.com/LEONEL01295/scada-master</code>. Se verificó que el commit enviado y todos los archivos modificados quedaron registrados y respaldados de forma exitosa en el repositorio remoto propio.
+    </div>
+    <div class="img-container">
+      <img src="paso_05_evidencia_resultado_final_github.png" alt="Paso 5 Evidencia Resultado Final GitHub">
+    </div>
+  </div>
+
+  <!-- CAMPOS OBLIGATORIOS RP -->
+  <div class="rp-section">
+    <div class="rp-title">Conclusiones</div>
+    <div class="rp-text">
+      Para terminar, en esta práctica me quedó claro que contar con un repositorio remoto propio en GitHub y mantenerlo sincronizado mediante el flujo add, commit y push es fundamental para respaldar el código de cualquier proyecto de software. Realizar un git pull de la versión del PM asegura trabajar siempre sobre la base más reciente del sistema, mientras que confirmar el resultado final en GitHub brinda la tranquilidad de que el trabajo quedó guardado y accesible en todo momento.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Observaciones</div>
+    <div class="rp-text">
+      Durante el proceso se observó que la secuencia git add . y git commit debe realizarse antes de cada git push para evitar enviar repositorios desactualizados. Asimismo, verificar las URLs con git remote -v evita cometer errores al elegir hacia qué servidor remoto enviar los commits.
+    </div>
+  </div>
+
+  <div class="rp-section">
+    <div class="rp-title">Anexos</div>
+    <div class="rp-text">
+      • Repositorio Remoto Propio GitHub: <code>https://github.com/LEONEL01295/scada-master</code><br>
+      • Portal Web Oficial de Descargas: <code>https://maqueta-de-industrial.web.app</code><br>
+      • Documentación Oficial de Git Remote & Push: <code>https://git-scm.com/docs/git-push</code>
+    </div>
+  </div>
+
+</body>
+</html>
